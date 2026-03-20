@@ -1,0 +1,15 @@
+.next/
+node_modules/
+out/
+.vercel/
+.env
+.env.local
+.env.production
+.gradle-user-home/
+dist/
+coverage/
+android/.gradle/
+android/local.properties
+android/captures/
+ios/App/Pods/
+ios/App/build/

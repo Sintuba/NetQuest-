@@ -1,0 +1,3 @@
+[functions.grade-answer]
+verify_jwt = true
+

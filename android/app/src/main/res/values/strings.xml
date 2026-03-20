@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NetQuest+</string>
+    <string name="title_activity_main">NetQuest+</string>
+    <string name="package_name">com.netquest.plus</string>
+    <string name="custom_url_scheme">com.netquest.plus</string>
+</resources>
